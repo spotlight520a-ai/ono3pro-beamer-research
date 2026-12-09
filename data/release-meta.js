@@ -1,7 +1,7 @@
 window.BEAMER_RELEASE_META = {
-  version: "v2026.11.17.9",
-  title: "v2026.11.17.9 · Philoent 图片亮度补正",
+  version: "v2026.12.09.1",
+  title: "v2026.12.09.1 · 2026-12-09 BSR Top 100 更新",
   reason:
-    "修正 Philoent 图片亮度漏抓：取 Listing 副图 3 右侧当前产品的 8500 Lumens，排除左侧 Sonstige 的 5000 Lumens，并继续保留普通流明原口径、来源图片与采用说明。",
-  fields: ["Philoent 8.500 lm", "对比图排除竞品", "普通流明不换算 ANSI", "版本可回退"],
+    "按 Amazon.de Video-Beamer 当前 Best Sellers #1–#100 完整榜单更新名次；上期 100 个竞品中 57 个仍在榜、43 个跌出，本期新进 43 个产品。",
+  fields: ["当前 Top 100 完整覆盖","43 个新进产品","ONO3Pro #92","上期名次可对比","版本可回退"],
 };

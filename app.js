@@ -335,7 +335,7 @@
     return bsrForAsin(product?.asin, product?.rank);
   }
 
-  function rankDeltaLabel(bsr, prefix = "较 11/11 ") {
+  function rankDeltaLabel(bsr, prefix = "较上期 ") {
     if (!Number.isFinite(bsr?.previousRank)) return "当前榜单补录";
     if (
       !Number.isFinite(bsr?.currentRank) ||
@@ -351,6 +351,9 @@
 
   function rankStatusLabel(bsr) {
     if (!Number.isFinite(bsr?.currentRank)) return "当前名次未采集";
+    if (bsr.rankSource === "previous-detail-page" && !bsr.inTop100) {
+      return "上期详情页口径 · 当前榜单未收录";
+    }
     if (bsr.rankSource === "detail-page" && !bsr.inTop100) {
       return "详情页口径 · 榜单未收录";
     }
@@ -359,7 +362,7 @@
 
   function bsrSnapshotHintText() {
     const meta = RANKS?.meta || {};
-    return `${meta.observedAtLabel || meta.observedAt || "时间未提供"} · 原榜 ${meta.previousSourceDate || DATA.meta?.sourceDate || "—"} · ${meta.rankRule || "仅代表采集时状态"}`;
+    return `${meta.observedAtLabel || meta.observedAt || "时间未提供"} · 上期榜单 ${meta.previousSourceDate || DATA.meta?.sourceDate || "—"} · ${meta.rankRule || "仅代表采集时状态"}`;
   }
 
   function originalPriceFor(product) {
@@ -1052,7 +1055,7 @@
         <td class="bsr-cell">
           <strong>#${escapeHTML(bsr.currentRank ?? "—")}</strong>
           <span>${escapeHTML(rankStatusLabel(bsr))} · ${escapeHTML(rankDeltaLabel(bsr))}</span>
-          <small>11/11 原榜 #${escapeHTML(bsr.previousRank ?? "—")} · 大类 ${escapeHTML(bsr.currentMajorBsr || "—")}</small>
+          <small>上期榜 #${escapeHTML(bsr.previousRank ?? "—")} · 大类 ${escapeHTML(bsr.currentMajorBsr || "—")}</small>
         </td>
         <td>
           <span class="asset-count">
@@ -1083,7 +1086,7 @@
         <span class="mobile-thumb">${imageURL ? `<img src="${escapeAttr(imageURL)}" alt="" loading="lazy" />` : ""}</span>
         <div class="mobile-copy">
           <strong>${escapeHTML(working.content.titleZh)}${product.manualFocus ? '<span class="own-product-mark">自有产品</span>' : `<span class="coverage-mark ${product.coverage === "base" ? "is-base" : "is-deep"}">${coverageLabel(product)}</span>`}</strong>
-          <span class="mobile-sub">${escapeHTML(product.brand)} · ${escapeHTML(system)} · 当前 #${escapeHTML(bsr.currentRank ?? "—")} · 11/11 #${escapeHTML(bsr.previousRank ?? "—")}</span>
+          <span class="mobile-sub">${escapeHTML(product.brand)} · ${escapeHTML(system)} · 当前 #${escapeHTML(bsr.currentRank ?? "—")} · 上期 #${escapeHTML(bsr.previousRank ?? "—")}</span>
           <div class="mobile-numbers">
             <span>当前 <strong>${currentPrice === null ? "不可售" : priceFormat.format(currentPrice)}</strong></span>
             <span>券后 <strong>${promoPrice ? priceFormat.format(promoPrice) : "—"}</strong></span>
@@ -1442,7 +1445,7 @@
               <div class="metric-item"><span>页面优惠 ${price.allPromotions?.length ? `· ${price.allPromotions.length} 项` : ""}</span><strong style="font-family:var(--font-sans);font-size:11px">${escapeHTML(price.allPromotions?.map((offer) => offer.raw).join("；") || promotionSignal(product))}</strong><small>${promoPrice ? `折后最低价 ${priceFormat.format(promoPrice)}` : escapeHTML(promotionNoteFor(product))}</small></div>
               <div class="metric-item"><span>用户评分</span><strong>★ ${escapeHTML(rating)}</strong><small>${escapeHTML(numberFormat.format(metricNumber(reviews)))} 条评价</small></div>
               <div class="metric-item"><span>近 30 天销量</span><strong>${product.metrics?.monthlySales ? escapeHTML(numberFormat.format(metricNumber(product.metrics.monthlySales))) : "—"}</strong><small>件</small></div>
-              <div class="metric-item"><span>当前 BSR · ${escapeHTML(RANKS?.meta?.observedAtLabel || "2026-11-17")}</span><strong>#${escapeHTML(bsr.currentRank ?? "—")}</strong><small>${escapeHTML(rankStatusLabel(bsr))} · 11/11 原榜 #${escapeHTML(bsr.previousRank ?? "—")} · ${escapeHTML(rankDeltaLabel(bsr))} · 大类 ${escapeHTML(bsr.currentMajorBsr || "—")}</small></div>
+              <div class="metric-item"><span>当前 BSR · ${escapeHTML(RANKS?.meta?.observedAtLabel || "2026-12-09")}</span><strong>#${escapeHTML(bsr.currentRank ?? "—")}</strong><small>${escapeHTML(rankStatusLabel(bsr))} · 上期榜 #${escapeHTML(bsr.previousRank ?? "—")} · ${escapeHTML(rankDeltaLabel(bsr))} · 大类 ${escapeHTML(bsr.currentMajorBsr || "—")}</small></div>
               <div class="metric-item"><span>系统</span><strong style="font-family:var(--font-sans);font-size:11px">${escapeHTML(system)}</strong></div>
               <div class="metric-item"><span>素材</span><strong>${imageCount} / ${aplusCount}</strong><small>Listing / A+</small></div>
             </div>
@@ -2398,7 +2401,7 @@
         "当前 BSR",
         (p) => {
           const bsr = bsrFor(p);
-          return `#${bsr.currentRank ?? "—"}（11/11 原榜 #${bsr.previousRank ?? "—"}，${rankDeltaLabel(bsr, "")}） / 大类 ${bsr.currentMajorBsr || "—"}`;
+          return `#${bsr.currentRank ?? "—"}（上期榜 #${bsr.previousRank ?? "—"}，${rankDeltaLabel(bsr, "")}） / 大类 ${bsr.currentMajorBsr || "—"}`;
         },
       ],
       ["重量", (p, w) => specOf(p, "重量", w)],
@@ -2821,7 +2824,7 @@
         标题或五点已经写明亮度时先行采用；前两处没有时才用图片补值，图片优先于产品详情。
         对比图只取当前产品一侧，不取旁边竞品数字。ANSI、ISO 流明、普通流明与 Lux
         保留原口径，不换算、不冒充。页面观察于
-        ${escapeHTML(meta.observedAt || "2026-11-17")}。
+        ${escapeHTML(meta.observedAt || "2026-12-09")}。
       </div>
 
       <div class="brightness-table-wrap">
@@ -2849,7 +2852,7 @@
                         <tr class="brightness-row is-${kind}" data-label="亮度记录">
                           <td data-label="BSR / 产品">
                             <div class="brightness-product">
-                              <span>${row.own ? `自有 · 当前 BSR #${escapeHTML(bsr.currentRank ?? "—")}` : `当前 BSR #${escapeHTML(bsr.currentRank ?? "—")} · 原榜 #${escapeHTML(bsr.previousRank ?? "—")}`}</span>
+                              <span>${row.own ? `自有 · 当前 BSR #${escapeHTML(bsr.currentRank ?? "—")}` : `当前 BSR #${escapeHTML(bsr.currentRank ?? "—")} · 上期榜 #${escapeHTML(bsr.previousRank ?? "—")}`}</span>
                               <strong>${escapeHTML(row.brand)} ${escapeHTML(row.model || "")}</strong>
                               <small>${escapeHTML(row.asin)}</small>
                             </div>
@@ -3337,7 +3340,7 @@
         <div class="audit-panel-heading">
           <div>
             <h3>全量售价与优惠</h3>
-            <p>119 个产品核对当前售价、原价和页面优惠；18 个当前榜单补录产品采用 2026-11-17 13:26 的商品详情快照。</p>
+            <p>156 个产品保留已有售价快照；本次 BSR 新进榜单产品按 2026-12-09 商品详情补齐价格、规格和图片。</p>
           </div>
         </div>
         <div class="promotion-note">
@@ -3755,8 +3758,8 @@
   function exportVisibleTable() {
     const rows = filteredProducts();
     const headers = [
-      `当前BSR（${RANKS?.meta?.observedAtLabel || "2026-11-17"}）`,
-      `原榜BSR（${RANKS?.meta?.previousSourceDate || "2026-11-11"}）`,
+      `当前BSR（${RANKS?.meta?.observedAtLabel || "2026-12-09"}）`,
+      `原榜BSR（${RANKS?.meta?.previousObservedAtLabel || "上期榜单"}）`,
       "名次变化",
       "当前大类BSR",
       "产品来源",
@@ -3928,7 +3931,7 @@
           </article>
           <article class="backup-card">
             <h3>导出完整备份</h3>
-            <p>包含研究页分析、全部 119 个产品资料、产品与全站版本，以及你在工具中替换或新增的图片。3,010 张采集图片随工具文件夹保存。</p>
+            <p>包含研究页分析、全部 156 个产品资料、产品与全站版本，以及你在工具中替换或新增的图片。3,844 张采集图片随工具文件夹保存。</p>
             <button class="button button-primary" type="button" data-action="export-backup">下载备份 JSON</button>
           </article>
           <article class="backup-card">
@@ -4004,10 +4007,10 @@
       reason:
         releaseMeta.reason ||
         (isRankRelease
-          ? "按 Amazon.de Video-Beamer Best Sellers 的实际槽位补齐当前 #1–#100，新增 18 个新进产品的标题、售价、评分、规格、图片和亮度，同时保留原 100 个跟踪产品与 2026-11-11 名次。"
-          : "逐项复核 119 个 Amazon 产品的购买区优惠，补入百分比结账优惠、活动编号与条件链接，并按每项优惠单独试算折后最低价。"),
+          ? "按 Amazon.de Video-Beamer Best Sellers 的实际槽位补齐当前 #1–#100，新增本次新进产品资料；上期榜单名次继续保留用于对比。"
+          : "逐项复核 156 个 Amazon 产品的购买区优惠，补入百分比结账优惠、活动编号与条件链接，并按每项优惠单独试算折后最低价。"),
       fields: releaseMeta.fields || (isRankRelease
-        ? ["完整 Top 100", "18 个新进产品", "当前 BSR", "原榜 BSR", "名次变化"]
+        ? ["完整 Top 100", "本期新进产品", "当前 BSR", "上期 BSR", "名次变化"]
         : [
             "全量售价与优惠",
             "百分比结账优惠",

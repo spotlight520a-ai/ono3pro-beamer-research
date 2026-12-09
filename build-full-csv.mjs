@@ -261,8 +261,10 @@ const rows = data.products.map((product) => {
   return [
     rank?.currentRank ?? product.rank,
     rank?.previousRank ?? product.rank,
-    rank?.rankSource === "detail-page"
-      ? "详情页口径（当前榜单未收录）"
+    rank?.rankSource.startsWith("detail-page") || rank?.rankSource === "previous-detail-page"
+      ? rank?.rankSource === "previous-detail-page"
+        ? "上期详情页口径（当前榜单未收录）"
+        : "详情页口径（当前榜单未收录）"
       : "当前 Top 100 榜单槽位",
     product.manualFocus ? "自有产品" : "BSR 竞品",
     coverageLabel(product),
@@ -334,8 +336,8 @@ const rows = data.products.map((product) => {
 });
 
 assertCsvTable("Full CSV", headers, rows);
-if (rows.length !== 119) {
-  throw new Error(`Full CSV expected 119 products, got ${rows.length}`);
+if (rows.length !== 156) {
+  throw new Error(`Full CSV expected 156 products, got ${rows.length}`);
 }
 
 const csv = [headers, ...rows]

@@ -1,38 +1,45 @@
 {
   "meta": {
-    "releaseVersion": "v2026.11.17.7",
-    "observedAt": "2026-11-17T05:25:08.000Z",
-    "observedAtLabel": "2026-11-17 13:25（中国时间）",
-    "previousSourceDate": "2026-11-11",
+    "releaseVersion": "v2026.12.09.1",
+    "observedAt": "2026-12-09T04:10:00.000Z",
+    "observedAtLabel": "2026-12-09 12:10（中国时间）",
+    "previousObservedAt": "2026-11-17T05:25:08.000Z",
+    "previousObservedAtLabel": "2026-11-17 13:25（中国时间）",
+    "previousSourceDate": "2026-11-17",
     "market": "Amazon.de",
     "category": "Video-Beamer",
     "nodeId": "3466351",
-    "source": "Amazon.de Video-Beamer Best Sellers 第 1–50、51–100 名完整榜单 + 18 个新进产品商品详情",
-    "listUrl": "https://www.amazon.de/gp/bestsellers/ce-de/3466351/ref=pd_zg_hrsr_ce-de",
-    "method": "读取 Best Sellers 的完整排名清单补齐 #1–#100；原跟踪产品继续保留 2026-11-11 名次，新进产品下载商品详情补齐标题、售价、评分、规格和图片。",
-    "rankRule": "Top 100 名次以 Amazon.de Video-Beamer Best Sellers 列表中 #1–#100 的实际槽位为准；商品详情页 BSR 可能因父子变体或观察时间不同而与榜单槽位不一致，未在榜单中的旧产品保留详情页名次并单独标注。",
+    "source": "Amazon.de Video-Beamer Best Sellers 第 1–50 名和第 51–100 名页面内的完整榜单顺序；新进产品补抓 Amazon.de 商品详情。",
+    "listUrl": "https://www.amazon.de/gp/bestsellers/electronics/3466351",
+    "method": "直接读取 Best Sellers 页面内 #1–#100 的完整顺序；与 2026-11-17 上期榜单逐 ASIN 对比，本期新进产品补抓标题、价格、评分、规格、卖点与图片。",
+    "rankRule": "Top 100 名次以 Amazon.de Video-Beamer Best Sellers 页面 #1–#100 的实际槽位为准；未出现在本期榜单的旧产品保留上期详情页名次，并明确标为“上期详情页口径”，不当作本期榜单名次。",
     "counts": {
-      "competitors": 118,
-      "originalTrackedCompetitors": 100,
-      "currentTop100FromOriginal": 82,
-      "currentTop100New": 18,
-      "originalOutsideCurrentTop100": 18,
-      "stillTop100": 82,
-      "outTop100": 18,
-      "improved": 35,
-      "unchanged": 4,
-      "worsened": 43,
+      "competitors": 155,
+      "previousTrackedTop100": 100,
+      "currentTop100FromPrevious": 57,
+      "currentTop100New": 43,
+      "previousTop100OutsideCurrent": 43,
+      "stillTop100": 57,
+      "outTop100": 43,
+      "improved": 23,
+      "unchanged": 1,
+      "worsened": 33,
       "fullListCount": 100,
       "listCoveragePercent": 100,
-      "detailOnlyConflicts": 4,
-      "visibleNewAsins": 18
+      "detailOnlyConflicts": 0,
+      "visibleNewAsins": 37,
+      "totalProducts": 156,
+      "listingImages": 1284,
+      "aplusImages": 2560,
+      "newBsrImagesPendingOcr": 834,
+      "availablePriceCount": 153
     },
     "ono": {
       "asin": "B0HFHN24F1",
-      "currentRank": 129,
-      "previousRank": 206,
-      "delta": 77,
-      "inTop100": false
+      "currentRank": 92,
+      "previousRank": 129,
+      "inTop100": true,
+      "delta": 37
     }
   },
   "products": {
@@ -49,20 +56,20 @@
       "currentRank": 2,
       "previousRank": 2,
       "currentMajorBsr": "738",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B09SL7XNRX": {
       "asin": "B09SL7XNRX",
-      "currentRank": 3,
-      "previousRank": null,
+      "currentRank": 6,
+      "previousRank": 3,
       "currentMajorBsr": "1.667",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0GVN266X6": {
       "asin": "B0GVN266X6",
-      "currentRank": 4,
+      "currentRank": 12,
       "previousRank": 4,
       "currentMajorBsr": "1.823",
       "inTop100": true,
@@ -70,15 +77,15 @@
     },
     "B0D3T44YZ2": {
       "asin": "B0D3T44YZ2",
-      "currentRank": 5,
-      "previousRank": 12,
+      "currentRank": 13,
+      "previousRank": 5,
       "currentMajorBsr": "2.019",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0DPHMRS9V": {
       "asin": "B0DPHMRS9V",
-      "currentRank": 6,
+      "currentRank": 5,
       "previousRank": 6,
       "currentMajorBsr": "2.437",
       "inTop100": true,
@@ -87,103 +94,103 @@
     "B0HKF4PD38": {
       "asin": "B0HKF4PD38",
       "currentRank": 7,
-      "previousRank": 9,
+      "previousRank": 7,
       "currentMajorBsr": "2.824",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0G2C87D47": {
       "asin": "B0G2C87D47",
-      "currentRank": 8,
-      "previousRank": 7,
+      "currentRank": 2,
+      "previousRank": 8,
       "currentMajorBsr": "2.993",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0FWHKYDZ5": {
       "asin": "B0FWHKYDZ5",
-      "currentRank": 9,
-      "previousRank": 5,
+      "currentRank": 3,
+      "previousRank": 9,
       "currentMajorBsr": "3.000",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0HKF7B9TS": {
       "asin": "B0HKF7B9TS",
-      "currentRank": 10,
-      "previousRank": 54,
+      "currentRank": 35,
+      "previousRank": 10,
       "currentMajorBsr": "3.053",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0HHRP7SFV": {
       "asin": "B0HHRP7SFV",
-      "currentRank": 11,
-      "previousRank": 8,
+      "currentRank": 33,
+      "previousRank": 11,
       "currentMajorBsr": "3.286",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0HLK3CDZP": {
       "asin": "B0HLK3CDZP",
-      "currentRank": 12,
-      "previousRank": 19,
+      "currentRank": 18,
+      "previousRank": 12,
       "currentMajorBsr": "3.856",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H4TKY7WG": {
       "asin": "B0H4TKY7WG",
-      "currentRank": 13,
-      "previousRank": 22,
+      "currentRank": 37,
+      "previousRank": 13,
       "currentMajorBsr": "3.885",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0FDVFCG62": {
       "asin": "B0FDVFCG62",
-      "currentRank": 14,
-      "previousRank": 13,
+      "currentRank": 17,
+      "previousRank": 14,
       "currentMajorBsr": "4.014",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B09HT8LL87": {
       "asin": "B09HT8LL87",
-      "currentRank": 15,
-      "previousRank": 10,
+      "currentRank": 14,
+      "previousRank": 15,
       "currentMajorBsr": "4.211",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H5W9ZPD9": {
       "asin": "B0H5W9ZPD9",
-      "currentRank": 16,
-      "previousRank": 21,
+      "currentRank": 20,
+      "previousRank": 16,
       "currentMajorBsr": "4.282",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H5WRCX9X": {
       "asin": "B0H5WRCX9X",
-      "currentRank": 17,
-      "previousRank": 11,
+      "currentRank": 36,
+      "previousRank": 17,
       "currentMajorBsr": "4.473",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0FGJC449H": {
       "asin": "B0FGJC449H",
-      "currentRank": 18,
-      "previousRank": 15,
+      "currentRank": 32,
+      "previousRank": 18,
       "currentMajorBsr": "4.564",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H2L3D8QZ": {
       "asin": "B0H2L3D8QZ",
-      "currentRank": 19,
-      "previousRank": 20,
+      "currentRank": 27,
+      "previousRank": 19,
       "currentMajorBsr": "5.033",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -191,15 +198,15 @@
     "B0HFWC8BMC": {
       "asin": "B0HFWC8BMC",
       "currentRank": 20,
-      "previousRank": 87,
+      "previousRank": 20,
       "currentMajorBsr": "5.087",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0GQ98XY1P": {
       "asin": "B0GQ98XY1P",
-      "currentRank": 21,
-      "previousRank": 16,
+      "currentRank": 57,
+      "previousRank": 21,
       "currentMajorBsr": "5.260",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -207,15 +214,15 @@
     "B0HLD4WKKB": {
       "asin": "B0HLD4WKKB",
       "currentRank": 22,
-      "previousRank": 14,
+      "previousRank": 22,
       "currentMajorBsr": "5.348",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DR2L1L3G": {
       "asin": "B0DR2L1L3G",
-      "currentRank": 23,
-      "previousRank": 45,
+      "currentRank": 59,
+      "previousRank": 23,
       "currentMajorBsr": "5.461",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -223,39 +230,39 @@
     "B0GT88QY4D": {
       "asin": "B0GT88QY4D",
       "currentRank": 24,
-      "previousRank": 71,
+      "previousRank": 24,
       "currentMajorBsr": "5.724",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DXBR7J1N": {
       "asin": "B0DXBR7J1N",
       "currentRank": 25,
-      "previousRank": 32,
+      "previousRank": 25,
       "currentMajorBsr": "5.905",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0CKHL1VMM": {
       "asin": "B0CKHL1VMM",
-      "currentRank": 26,
-      "previousRank": 47,
+      "currentRank": 93,
+      "previousRank": 26,
       "currentMajorBsr": "6.062",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0GCD71NYM": {
       "asin": "B0GCD71NYM",
-      "currentRank": 27,
-      "previousRank": 23,
+      "currentRank": 31,
+      "previousRank": 27,
       "currentMajorBsr": "6.110",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0FS18DZVX": {
       "asin": "B0FS18DZVX",
-      "currentRank": 28,
-      "previousRank": 44,
+      "currentRank": 45,
+      "previousRank": 28,
       "currentMajorBsr": "6.117",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -263,31 +270,31 @@
     "B0H38BMT32": {
       "asin": "B0H38BMT32",
       "currentRank": 29,
-      "previousRank": null,
+      "previousRank": 29,
       "currentMajorBsr": "6.470",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HDPBD6V7": {
       "asin": "B0HDPBD6V7",
       "currentRank": 30,
-      "previousRank": 48,
+      "previousRank": 30,
       "currentMajorBsr": "6.500",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0GV3QMJRP": {
       "asin": "B0GV3QMJRP",
-      "currentRank": 31,
-      "previousRank": 40,
+      "currentRank": 19,
+      "previousRank": 31,
       "currentMajorBsr": "6.562",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H2MLLQZ5": {
       "asin": "B0H2MLLQZ5",
-      "currentRank": 32,
-      "previousRank": 29,
+      "currentRank": 53,
+      "previousRank": 32,
       "currentMajorBsr": "6.580",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -295,31 +302,31 @@
     "B0HF7931DZ": {
       "asin": "B0HF7931DZ",
       "currentRank": 33,
-      "previousRank": 18,
+      "previousRank": 33,
       "currentMajorBsr": "6.673",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F5B8M3FS": {
       "asin": "B0F5B8M3FS",
-      "currentRank": 34,
-      "previousRank": 39,
+      "currentRank": 63,
+      "previousRank": 34,
       "currentMajorBsr": "6.780",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0FPFLL4WN": {
       "asin": "B0FPFLL4WN",
-      "currentRank": 35,
-      "previousRank": 53,
+      "currentRank": 88,
+      "previousRank": 35,
       "currentMajorBsr": "6.901",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0G43FF84L": {
       "asin": "B0G43FF84L",
-      "currentRank": 36,
-      "previousRank": 28,
+      "currentRank": 15,
+      "previousRank": 36,
       "currentMajorBsr": "6.979",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -327,31 +334,31 @@
     "B0GTSP7893": {
       "asin": "B0GTSP7893",
       "currentRank": 37,
-      "previousRank": 52,
+      "previousRank": 37,
       "currentMajorBsr": "7.102",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0GXZFVQ46": {
       "asin": "B0GXZFVQ46",
-      "currentRank": 38,
-      "previousRank": 82,
+      "currentRank": 8,
+      "previousRank": 38,
       "currentMajorBsr": "7.256",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0F9WWH64C": {
       "asin": "B0F9WWH64C",
-      "currentRank": 39,
-      "previousRank": 26,
+      "currentRank": 30,
+      "previousRank": 39,
       "currentMajorBsr": "7.461",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0GXJXVM3N": {
       "asin": "B0GXJXVM3N",
-      "currentRank": 40,
-      "previousRank": 42,
+      "currentRank": 80,
+      "previousRank": 40,
       "currentMajorBsr": "7.578",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -359,15 +366,15 @@
     "B0HGY9XKYG": {
       "asin": "B0HGY9XKYG",
       "currentRank": 41,
-      "previousRank": 35,
+      "previousRank": 41,
       "currentMajorBsr": "7.614",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0G91DDGWR": {
       "asin": "B0G91DDGWR",
-      "currentRank": 42,
-      "previousRank": 41,
+      "currentRank": 39,
+      "previousRank": 42,
       "currentMajorBsr": "7.806",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -375,23 +382,23 @@
     "B0GXDF9V5V": {
       "asin": "B0GXDF9V5V",
       "currentRank": 43,
-      "previousRank": 75,
+      "previousRank": 43,
       "currentMajorBsr": "7.953",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FGN91MKT": {
       "asin": "B0FGN91MKT",
-      "currentRank": 44,
-      "previousRank": 17,
+      "currentRank": 99,
+      "previousRank": 44,
       "currentMajorBsr": "8.133",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0GLXQ9336": {
       "asin": "B0GLXQ9336",
-      "currentRank": 45,
-      "previousRank": 30,
+      "currentRank": 28,
+      "previousRank": 45,
       "currentMajorBsr": "8.213",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -399,23 +406,23 @@
     "B0GWLJ5C1V": {
       "asin": "B0GWLJ5C1V",
       "currentRank": 46,
-      "previousRank": 78,
+      "previousRank": 46,
       "currentMajorBsr": "8.261",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HFMZ5N2F": {
       "asin": "B0HFMZ5N2F",
-      "currentRank": 47,
-      "previousRank": 85,
+      "currentRank": 11,
+      "previousRank": 47,
       "currentMajorBsr": "8.278",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H1RP4W7M": {
       "asin": "B0H1RP4W7M",
-      "currentRank": 48,
-      "previousRank": 24,
+      "currentRank": 82,
+      "previousRank": 48,
       "currentMajorBsr": "8.290",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -423,31 +430,31 @@
     "B0HPXNKFF8": {
       "asin": "B0HPXNKFF8",
       "currentRank": 49,
-      "previousRank": 62,
+      "previousRank": 49,
       "currentMajorBsr": "8.297",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FGD18XRL": {
       "asin": "B0FGD18XRL",
-      "currentRank": 50,
-      "previousRank": 64,
+      "currentRank": 84,
+      "previousRank": 50,
       "currentMajorBsr": "8.390",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0DTPDH54F": {
       "asin": "B0DTPDH54F",
-      "currentRank": 51,
-      "previousRank": 65,
+      "currentRank": 52,
+      "previousRank": 51,
       "currentMajorBsr": "8.682",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B07XTX5YBD": {
       "asin": "B07XTX5YBD",
-      "currentRank": 52,
-      "previousRank": 38,
+      "currentRank": 73,
+      "previousRank": 52,
       "currentMajorBsr": "8.736",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -455,47 +462,47 @@
     "B0GLR3LC89": {
       "asin": "B0GLR3LC89",
       "currentRank": 53,
-      "previousRank": null,
+      "previousRank": 53,
       "currentMajorBsr": "8.796",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FJS4MB6H": {
       "asin": "B0FJS4MB6H",
       "currentRank": 54,
-      "previousRank": 33,
+      "previousRank": 54,
       "currentMajorBsr": "9.189",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B08NDQ8BC6": {
       "asin": "B08NDQ8BC6",
       "currentRank": 55,
-      "previousRank": 60,
+      "previousRank": 55,
       "currentMajorBsr": "9.459",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0CKMRCZ1Q": {
       "asin": "B0CKMRCZ1Q",
-      "currentRank": 56,
-      "previousRank": 37,
+      "currentRank": 50,
+      "previousRank": 56,
       "currentMajorBsr": "3.668",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H9541WLG": {
       "asin": "B0H9541WLG",
-      "currentRank": 57,
-      "previousRank": 25,
+      "currentRank": 25,
+      "previousRank": 57,
       "currentMajorBsr": "9.711",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H8813LDN": {
       "asin": "B0H8813LDN",
-      "currentRank": 58,
-      "previousRank": 51,
+      "currentRank": 86,
+      "previousRank": 58,
       "currentMajorBsr": "9.979",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -503,23 +510,23 @@
     "B0HN1D7K58": {
       "asin": "B0HN1D7K58",
       "currentRank": 59,
-      "previousRank": 76,
+      "previousRank": 59,
       "currentMajorBsr": "10.395",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F8BN226N": {
       "asin": "B0F8BN226N",
-      "currentRank": 60,
-      "previousRank": null,
+      "currentRank": 95,
+      "previousRank": 60,
       "currentMajorBsr": "10.667",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0HJ8BRSTN": {
       "asin": "B0HJ8BRSTN",
-      "currentRank": 61,
-      "previousRank": null,
+      "currentRank": 21,
+      "previousRank": 61,
       "currentMajorBsr": "10.699",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -527,15 +534,15 @@
     "B0FFG5W6MW": {
       "asin": "B0FFG5W6MW",
       "currentRank": 62,
-      "previousRank": null,
+      "previousRank": 62,
       "currentMajorBsr": "10.701",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0H4YSN8S4": {
       "asin": "B0H4YSN8S4",
-      "currentRank": 63,
-      "previousRank": 43,
+      "currentRank": 72,
+      "previousRank": 63,
       "currentMajorBsr": "10.905",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -543,23 +550,23 @@
     "B0GY8ZHLTP": {
       "asin": "B0GY8ZHLTP",
       "currentRank": 64,
-      "previousRank": 72,
+      "previousRank": 64,
       "currentMajorBsr": "11.106",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B08L9BNPZ8": {
       "asin": "B08L9BNPZ8",
-      "currentRank": 65,
-      "previousRank": 81,
+      "currentRank": 98,
+      "previousRank": 65,
       "currentMajorBsr": "11.293",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0F9L5B5WB": {
       "asin": "B0F9L5B5WB",
-      "currentRank": 66,
-      "previousRank": 63,
+      "currentRank": 70,
+      "previousRank": 66,
       "currentMajorBsr": "11.411",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -567,23 +574,23 @@
     "B0F2GDYXBF": {
       "asin": "B0F2GDYXBF",
       "currentRank": 67,
-      "previousRank": 55,
+      "previousRank": 67,
       "currentMajorBsr": "11.468",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HD5JNHYG": {
       "asin": "B0HD5JNHYG",
-      "currentRank": 68,
-      "previousRank": 67,
+      "currentRank": 75,
+      "previousRank": 68,
       "currentMajorBsr": "11.531",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0GYRLWWXK": {
       "asin": "B0GYRLWWXK",
-      "currentRank": 69,
-      "previousRank": 79,
+      "currentRank": 44,
+      "previousRank": 69,
       "currentMajorBsr": "11.584",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -591,55 +598,55 @@
     "B0HMWDDRHV": {
       "asin": "B0HMWDDRHV",
       "currentRank": 70,
-      "previousRank": 61,
+      "previousRank": 70,
       "currentMajorBsr": "11.675",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HC67NJTQ": {
       "asin": "B0HC67NJTQ",
       "currentRank": 71,
-      "previousRank": 36,
+      "previousRank": 71,
       "currentMajorBsr": "12.117",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HJ81X52R": {
       "asin": "B0HJ81X52R",
       "currentRank": 72,
-      "previousRank": 50,
+      "previousRank": 72,
       "currentMajorBsr": "12.205",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0GL2B6872": {
       "asin": "B0GL2B6872",
       "currentRank": 73,
-      "previousRank": null,
+      "previousRank": 73,
       "currentMajorBsr": "12.730",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HMLCBF6T": {
       "asin": "B0HMLCBF6T",
       "currentRank": 74,
-      "previousRank": 80,
+      "previousRank": 74,
       "currentMajorBsr": "13.017",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FJ225YRM": {
       "asin": "B0FJ225YRM",
-      "currentRank": 75,
-      "previousRank": 46,
+      "currentRank": 49,
+      "previousRank": 75,
       "currentMajorBsr": "13.075",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H7R1FLCP": {
       "asin": "B0H7R1FLCP",
-      "currentRank": 76,
-      "previousRank": 31,
+      "currentRank": 91,
+      "previousRank": 76,
       "currentMajorBsr": "13.554",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -647,23 +654,23 @@
     "B0GXG75PYK": {
       "asin": "B0GXG75PYK",
       "currentRank": 77,
-      "previousRank": 70,
+      "previousRank": 77,
       "currentMajorBsr": "14.006",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DSHMQ76C": {
       "asin": "B0DSHMQ76C",
-      "currentRank": 78,
-      "previousRank": 56,
+      "currentRank": 58,
+      "previousRank": 78,
       "currentMajorBsr": "14.070",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B0H9X7JP4T": {
       "asin": "B0H9X7JP4T",
-      "currentRank": 79,
-      "previousRank": 59,
+      "currentRank": 76,
+      "previousRank": 79,
       "currentMajorBsr": "14.229",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -671,15 +678,15 @@
     "B0FMXY4ZKG": {
       "asin": "B0FMXY4ZKG",
       "currentRank": 80,
-      "previousRank": null,
+      "previousRank": 80,
       "currentMajorBsr": "14.287",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B019W744BW": {
       "asin": "B019W744BW",
-      "currentRank": 81,
-      "previousRank": 49,
+      "currentRank": 4,
+      "previousRank": 81,
       "currentMajorBsr": "14.414",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -687,39 +694,39 @@
     "B0GGQXGGFJ": {
       "asin": "B0GGQXGGFJ",
       "currentRank": 82,
-      "previousRank": null,
+      "previousRank": 82,
       "currentMajorBsr": "14.627",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F8HTLF87": {
       "asin": "B0F8HTLF87",
       "currentRank": 83,
-      "previousRank": null,
+      "previousRank": 83,
       "currentMajorBsr": "14.744",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DL9HH3VR": {
       "asin": "B0DL9HH3VR",
       "currentRank": 84,
-      "previousRank": 83,
+      "previousRank": 84,
       "currentMajorBsr": "14.987",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0BWS6TZNL": {
       "asin": "B0BWS6TZNL",
       "currentRank": 85,
-      "previousRank": 90,
+      "previousRank": 85,
       "currentMajorBsr": "15.005",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DGVBNRYD": {
       "asin": "B0DGVBNRYD",
-      "currentRank": 86,
-      "previousRank": 84,
+      "currentRank": 69,
+      "previousRank": 86,
       "currentMajorBsr": "15.123",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -727,31 +734,31 @@
     "B0HH8LV1VJ": {
       "asin": "B0HH8LV1VJ",
       "currentRank": 87,
-      "previousRank": 34,
+      "previousRank": 87,
       "currentMajorBsr": "15.805",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0H6QDSFSX": {
       "asin": "B0H6QDSFSX",
       "currentRank": 88,
-      "previousRank": 99,
+      "previousRank": 88,
       "currentMajorBsr": "15.896",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F6CLV55Q": {
       "asin": "B0F6CLV55Q",
       "currentRank": 89,
-      "previousRank": 77,
+      "previousRank": 89,
       "currentMajorBsr": "16.105",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HJ1JFPQK": {
       "asin": "B0HJ1JFPQK",
-      "currentRank": 90,
-      "previousRank": null,
+      "currentRank": 46,
+      "previousRank": 90,
       "currentMajorBsr": "16.126",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -759,55 +766,55 @@
     "B0HDP6MRNY": {
       "asin": "B0HDP6MRNY",
       "currentRank": 91,
-      "previousRank": null,
+      "previousRank": 91,
       "currentMajorBsr": "16.363",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FB3RN3D8": {
       "asin": "B0FB3RN3D8",
       "currentRank": 92,
-      "previousRank": null,
+      "previousRank": 92,
       "currentMajorBsr": "16.741",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0HM7GY7P9": {
       "asin": "B0HM7GY7P9",
       "currentRank": 93,
-      "previousRank": null,
+      "previousRank": 93,
       "currentMajorBsr": "16.860",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0H2GPZMXX": {
       "asin": "B0H2GPZMXX",
       "currentRank": 94,
-      "previousRank": null,
+      "previousRank": 94,
       "currentMajorBsr": "17.707",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0DZXPGYK2": {
       "asin": "B0DZXPGYK2",
       "currentRank": 95,
-      "previousRank": null,
+      "previousRank": 95,
       "currentMajorBsr": "18.038",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0FCF969PQ": {
       "asin": "B0FCF969PQ",
       "currentRank": 96,
-      "previousRank": null,
+      "previousRank": 96,
       "currentMajorBsr": "18.088",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F2TBYZRK": {
       "asin": "B0F2TBYZRK",
-      "currentRank": 97,
-      "previousRank": 100,
+      "currentRank": 40,
+      "previousRank": 97,
       "currentMajorBsr": "18.095",
       "inTop100": true,
       "rankSource": "bestseller-list"
@@ -815,178 +822,474 @@
     "B0FWPHSQV9": {
       "asin": "B0FWPHSQV9",
       "currentRank": 98,
-      "previousRank": null,
+      "previousRank": 98,
       "currentMajorBsr": "18.777",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B0F37QW5NF": {
       "asin": "B0F37QW5NF",
       "currentRank": 99,
-      "previousRank": 57,
+      "previousRank": 99,
       "currentMajorBsr": "19.444",
-      "inTop100": true,
-      "rankSource": "bestseller-list"
+      "inTop100": false,
+      "rankSource": "previous-detail-page"
     },
     "B09YCWNCFB": {
       "asin": "B09YCWNCFB",
-      "currentRank": 100,
-      "previousRank": 69,
+      "currentRank": 71,
+      "previousRank": 100,
       "currentMajorBsr": "19.475",
       "inTop100": true,
       "rankSource": "bestseller-list"
     },
     "B09DCKJBCH": {
+      "asin": "B09DCKJBCH",
       "currentRank": 3,
       "previousRank": 3,
       "currentMajorBsr": "1.666",
       "inTop100": false,
-      "asin": "B09DCKJBCH",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0CG1YNQJB": {
+      "asin": "B0CG1YNQJB",
       "currentRank": 116,
-      "previousRank": 97,
+      "previousRank": 116,
       "currentMajorBsr": "22.942",
       "inTop100": false,
-      "asin": "B0CG1YNQJB",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0DCN1FN61": {
+      "asin": "B0DCN1FN61",
       "currentRank": 110,
-      "previousRank": 66,
+      "previousRank": 110,
       "currentMajorBsr": "21.334",
       "inTop100": false,
-      "asin": "B0DCN1FN61",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0DS61J8JD": {
+      "asin": "B0DS61J8JD",
       "currentRank": 120,
-      "previousRank": 89,
+      "previousRank": 120,
       "currentMajorBsr": "23.297",
       "inTop100": false,
-      "asin": "B0DS61J8JD",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0FBWRZPY5": {
-      "currentRank": 96,
-      "previousRank": 88,
-      "currentMajorBsr": "18.088",
-      "inTop100": false,
       "asin": "B0FBWRZPY5",
-      "rankSource": "detail-page"
+      "currentRank": 22,
+      "previousRank": 96,
+      "currentMajorBsr": "18.088",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     },
     "B0FPQMZKKZ": {
+      "asin": "B0FPQMZKKZ",
       "currentRank": 181,
-      "previousRank": 74,
+      "previousRank": 181,
       "currentMajorBsr": "37.886",
       "inTop100": false,
-      "asin": "B0FPQMZKKZ",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0G5XQ2G2C": {
+      "asin": "B0G5XQ2G2C",
       "currentRank": 28,
-      "previousRank": 91,
+      "previousRank": 28,
       "currentMajorBsr": "6.117",
       "inTop100": false,
-      "asin": "B0G5XQ2G2C",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0H4FF1BNX": {
+      "asin": "B0H4FF1BNX",
       "currentRank": 135,
-      "previousRank": 94,
+      "previousRank": 135,
       "currentMajorBsr": "26.200",
       "inTop100": false,
-      "asin": "B0H4FF1BNX",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0H4KYK9NT": {
+      "asin": "B0H4KYK9NT",
       "currentRank": 133,
-      "previousRank": 96,
+      "previousRank": 133,
       "currentMajorBsr": "25.511",
       "inTop100": false,
-      "asin": "B0H4KYK9NT",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0H6FM9THQ": {
-      "currentRank": 112,
-      "previousRank": 58,
-      "currentMajorBsr": "21.554",
-      "inTop100": false,
       "asin": "B0H6FM9THQ",
-      "rankSource": "detail-page"
+      "currentRank": 29,
+      "previousRank": 112,
+      "currentMajorBsr": "21.554",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     },
     "B0HC3L266T": {
+      "asin": "B0HC3L266T",
       "currentRank": 114,
-      "previousRank": 95,
+      "previousRank": 114,
       "currentMajorBsr": "22.109",
       "inTop100": false,
-      "asin": "B0HC3L266T",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0HD5SWVP5": {
+      "asin": "B0HD5SWVP5",
       "currentRank": 109,
-      "previousRank": 93,
+      "previousRank": 109,
       "currentMajorBsr": "21.313",
       "inTop100": false,
-      "asin": "B0HD5SWVP5",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0HGLZM3R6": {
-      "currentRank": 136,
-      "previousRank": 68,
-      "currentMajorBsr": "26.259",
-      "inTop100": false,
       "asin": "B0HGLZM3R6",
-      "rankSource": "detail-page"
+      "currentRank": 85,
+      "previousRank": 136,
+      "currentMajorBsr": "26.259",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     },
     "B0HH96P5VS": {
+      "asin": "B0HH96P5VS",
       "currentRank": 142,
-      "previousRank": 73,
+      "previousRank": 142,
       "currentMajorBsr": "26.840",
       "inTop100": false,
-      "asin": "B0HH96P5VS",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0HJ24W4NZ": {
-      "currentRank": 73,
-      "previousRank": 98,
-      "currentMajorBsr": "12.730",
-      "inTop100": false,
       "asin": "B0HJ24W4NZ",
-      "rankSource": "detail-page"
+      "currentRank": 65,
+      "previousRank": 73,
+      "currentMajorBsr": "12.730",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     },
     "B0HKHGGT7B": {
-      "currentRank": 197,
-      "previousRank": 86,
-      "currentMajorBsr": "42.506",
-      "inTop100": false,
       "asin": "B0HKHGGT7B",
-      "rankSource": "detail-page"
+      "currentRank": 60,
+      "previousRank": 197,
+      "currentMajorBsr": "42.506",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     },
     "B0HMHP67LX": {
+      "asin": "B0HMHP67LX",
       "currentRank": 130,
-      "previousRank": 27,
+      "previousRank": 130,
       "currentMajorBsr": "25.200",
       "inTop100": false,
-      "asin": "B0HMHP67LX",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0HP24B9TM": {
+      "asin": "B0HP24B9TM",
       "currentRank": 102,
-      "previousRank": 92,
+      "previousRank": 102,
       "currentMajorBsr": "20.701",
       "inTop100": false,
-      "asin": "B0HP24B9TM",
-      "rankSource": "detail-page"
+      "rankSource": "previous-detail-page"
     },
     "B0HFHN24F1": {
-      "currentRank": 129,
-      "previousRank": 206,
-      "currentMajorBsr": "25.151",
-      "inTop100": false,
       "asin": "B0HFHN24F1",
-      "rankSource": "detail-page"
+      "currentRank": 92,
+      "previousRank": 129,
+      "currentMajorBsr": "13.865",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HD5K5V9G": {
+      "asin": "B0HD5K5V9G",
+      "currentRank": 7,
+      "previousRank": null,
+      "currentMajorBsr": "1.787",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HQHQHLL1": {
+      "asin": "B0HQHQHLL1",
+      "currentRank": 9,
+      "previousRank": null,
+      "currentMajorBsr": "2.165",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HHCV3BBY": {
+      "asin": "B0HHCV3BBY",
+      "currentRank": 10,
+      "previousRank": null,
+      "currentMajorBsr": "2.347",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HNVP2S57": {
+      "asin": "B0HNVP2S57",
+      "currentRank": 16,
+      "previousRank": null,
+      "currentMajorBsr": "3.780",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HGFVFV1P": {
+      "asin": "B0HGFVFV1P",
+      "currentRank": 23,
+      "previousRank": null,
+      "currentMajorBsr": "5.037",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0F5HDQPRV": {
+      "asin": "B0F5HDQPRV",
+      "currentRank": 24,
+      "previousRank": null,
+      "currentMajorBsr": "5.084",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0FMXY3HF8": {
+      "asin": "B0FMXY3HF8",
+      "currentRank": 26,
+      "previousRank": null,
+      "currentMajorBsr": "5.195",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HPT3K45V": {
+      "asin": "B0HPT3K45V",
+      "currentRank": 34,
+      "previousRank": null,
+      "currentMajorBsr": "6.158",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0F38FQ1SZ": {
+      "asin": "B0F38FQ1SZ",
+      "currentRank": 38,
+      "previousRank": null,
+      "currentMajorBsr": "4.718",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HKJH8H6T": {
+      "asin": "B0HKJH8H6T",
+      "currentRank": 41,
+      "previousRank": null,
+      "currentMajorBsr": "6.937",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0GYF6C473": {
+      "asin": "B0GYF6C473",
+      "currentRank": 42,
+      "previousRank": null,
+      "currentMajorBsr": "6.944",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HKHC4Z7X": {
+      "asin": "B0HKHC4Z7X",
+      "currentRank": 43,
+      "previousRank": null,
+      "currentMajorBsr": "",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HDNT592M": {
+      "asin": "B0HDNT592M",
+      "currentRank": 47,
+      "previousRank": null,
+      "currentMajorBsr": "7.625",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0GT7YHJY2": {
+      "asin": "B0GT7YHJY2",
+      "currentRank": 48,
+      "previousRank": null,
+      "currentMajorBsr": "7.680",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HJ1H7TGQ": {
+      "asin": "B0HJ1H7TGQ",
+      "currentRank": 51,
+      "previousRank": null,
+      "currentMajorBsr": "7.377",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HGB285RD": {
+      "asin": "B0HGB285RD",
+      "currentRank": 54,
+      "previousRank": null,
+      "currentMajorBsr": "8.210",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HCP53GNC": {
+      "asin": "B0HCP53GNC",
+      "currentRank": 55,
+      "previousRank": null,
+      "currentMajorBsr": "8.401",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B08G8FTLXZ": {
+      "asin": "B08G8FTLXZ",
+      "currentRank": 56,
+      "previousRank": null,
+      "currentMajorBsr": "8.614",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HQ5Z2DB4": {
+      "asin": "B0HQ5Z2DB4",
+      "currentRank": 61,
+      "previousRank": null,
+      "currentMajorBsr": "9.163",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0FNWJ51ZP": {
+      "asin": "B0FNWJ51ZP",
+      "currentRank": 62,
+      "previousRank": null,
+      "currentMajorBsr": "9.330",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HQTFC7NH": {
+      "asin": "B0HQTFC7NH",
+      "currentRank": 64,
+      "previousRank": null,
+      "currentMajorBsr": "9.425",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HKHQJ3NP": {
+      "asin": "B0HKHQJ3NP",
+      "currentRank": 66,
+      "previousRank": null,
+      "currentMajorBsr": "9.661",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HJGC6KRD": {
+      "asin": "B0HJGC6KRD",
+      "currentRank": 67,
+      "previousRank": null,
+      "currentMajorBsr": "9.797",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HSY5V1S8": {
+      "asin": "B0HSY5V1S8",
+      "currentRank": 68,
+      "previousRank": null,
+      "currentMajorBsr": "9.877",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0GWQSNR8P": {
+      "asin": "B0GWQSNR8P",
+      "currentRank": 74,
+      "previousRank": null,
+      "currentMajorBsr": "10.587",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0H8T4YP3N": {
+      "asin": "B0H8T4YP3N",
+      "currentRank": 77,
+      "previousRank": null,
+      "currentMajorBsr": "10.941",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0F6D1XXMQ": {
+      "asin": "B0F6D1XXMQ",
+      "currentRank": 78,
+      "previousRank": null,
+      "currentMajorBsr": "11.027",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HN4NXCH8": {
+      "asin": "B0HN4NXCH8",
+      "currentRank": 79,
+      "previousRank": null,
+      "currentMajorBsr": "11.266",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HMLL623F": {
+      "asin": "B0HMLL623F",
+      "currentRank": 81,
+      "previousRank": null,
+      "currentMajorBsr": "11.877",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0H1QY71J6": {
+      "asin": "B0H1QY71J6",
+      "currentRank": 83,
+      "previousRank": null,
+      "currentMajorBsr": "11.984",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HGKF1RC6": {
+      "asin": "B0HGKF1RC6",
+      "currentRank": 87,
+      "previousRank": null,
+      "currentMajorBsr": "12.873",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HMWH5QBM": {
+      "asin": "B0HMWH5QBM",
+      "currentRank": 89,
+      "previousRank": null,
+      "currentMajorBsr": "13.335",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HKJ24ZL4": {
+      "asin": "B0HKJ24ZL4",
+      "currentRank": 90,
+      "previousRank": null,
+      "currentMajorBsr": "13.457",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HPKSN77F": {
+      "asin": "B0HPKSN77F",
+      "currentRank": 94,
+      "previousRank": null,
+      "currentMajorBsr": "14.615",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0DXB5J3J6": {
+      "asin": "B0DXB5J3J6",
+      "currentRank": 96,
+      "previousRank": null,
+      "currentMajorBsr": "15.019",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HGRKHGCQ": {
+      "asin": "B0HGRKHGCQ",
+      "currentRank": 97,
+      "previousRank": null,
+      "currentMajorBsr": "15.273",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
+    },
+    "B0HN4L5YHD": {
+      "asin": "B0HN4L5YHD",
+      "currentRank": 100,
+      "previousRank": null,
+      "currentMajorBsr": "15.767",
+      "inTop100": true,
+      "rankSource": "bestseller-list"
     }
   }
 }
